@@ -22,10 +22,13 @@ for(var i=0;i<pageNames.length;i++){
 }
 document.title=appName;
 document.getElementById('favicon').href=favicon;
-
-
-
-
-
-
-
+var d=new Date();
+var day=d.getDate();
+var month=d.getMonth()+1;
+var year=d.getFullYear();
+var nextYear=d.getFullYear()+1;
+if(month>=11 && month!=1 && year<nextYear){
+    document.getElementById("wrapper").style.backgroundImage="url('xiononifada.gif')";
+}else{
+    document.getElementById("wrapper").style.backgroundImage="url('main-background.jpg')";
+}
