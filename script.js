@@ -29,8 +29,8 @@ var year=d.getFullYear();
 var nextYear=d.getFullYear()+1;
 if(month>=11 && month!=1 && year<nextYear){
     document.getElementById("wrapper").style.backgroundImage="url('xiononifada.gif')";
-    document.getElementsByClassName("pages"). style.backgroundColor="transparent";
+    document.getElementsByClassName("pages").style.backgroundColor="transparent";
 }else{
     document.getElementById("wrapper").style.backgroundImage="url('main-background.jpg')";
-    document.getElementsByClassName("pages"). style.backgroundColor="white";
+    document.getElementsByClassName("pages").style.backgroundColor="white";
 }
